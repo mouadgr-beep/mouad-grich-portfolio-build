@@ -1,47 +1,40 @@
-export default function Page() {
+import { createClient } from '@/lib/supabase/server'
+import { SmoothScroll } from '@/components/smooth-scroll'
+import { Navbar } from '@/components/navbar'
+import { Hero } from '@/components/hero'
+import { About } from '@/components/about'
+import { Skills } from '@/components/skills'
+import { Projects } from '@/components/projects'
+import { ExperienceSection } from '@/components/experience'
+import { Contact } from '@/components/contact'
+import { Footer } from '@/components/footer'
+import type { Project, Experience, Skill } from '@/lib/types'
+
+export default async function Home() {
+  const supabase = await createClient()
+
+  const [{ data: projects }, { data: experiences }, { data: skills }] = await Promise.all([
+    supabase
+      .from('projects')
+      .select('*')
+      .eq('published', true)
+      .order('sort_order', { ascending: true }),
+    supabase.from('experiences').select('*').order('sort_order', { ascending: true }),
+    supabase.from('skills').select('*').order('sort_order', { ascending: true }),
+  ])
+
   return (
-    <main
-      style={{
-        colorScheme: 'light dark',
-        position: 'relative',
-        display: 'flex',
-        minHeight: '100vh',
-        alignItems: 'center',
-        justifyContent: 'center',
-        backgroundColor: 'light-dark(#fff, #000)',
-        color: 'light-dark(#000, #fff)',
-      }}
-    >
-      <svg
-        aria-hidden="true"
-        style={{ width: 80, height: 80 }}
-        width={80}
-        height={80}
-        fill="none"
-        viewBox="0 0 20 20"
-        xmlns="http://www.w3.org/2000/svg"
-        stroke="currentColor"
-        strokeWidth="0.5"
-      >
-        <path
-          d="M14.2 14.2H17V6.9375C17 4.76288 15.2371 3 13.0625 3H5.8V5.8M14.2 14.2V7.79063L7.79062 14.2H14.2ZM14.2 14.2V17H6.9375C4.76288 17 3 15.2371 3 13.0625V5.8H5.8M5.8 5.8V12.2313L12.2313 5.8H5.8Z"
-          strokeLinejoin="round"
-        />
-      </svg>
-      <p
-        style={{
-          position: 'absolute',
-          left: '50%',
-          top: 'calc(50% + 56px)',
-          transform: 'translateX(-50%)',
-          whiteSpace: 'nowrap',
-          fontSize: '14px',
-          fontWeight: 500,
-          color: 'light-dark(#71717a, #a1a1aa)',
-        }}
-      >
-        Your v0 generation will show here.
-      </p>
-    </main>
+    <SmoothScroll>
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Skills skills={(skills as Skill[]) ?? []} />
+        <Projects projects={(projects as Project[]) ?? []} />
+        <ExperienceSection experiences={(experiences as Experience[]) ?? []} />
+        <Contact />
+      </main>
+      <Footer />
+    </SmoothScroll>
   )
 }
