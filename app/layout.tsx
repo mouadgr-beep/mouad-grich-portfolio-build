@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Mouad Grich — Graphic Designer & Visual Artist',
     description:
-      'Sports posters, brand campaigns, and cultural visuals from Marrakech, Morocco.',
+      'Sports posters, brand campaigns, and cultural visuals from Tanger, Morocco.',
     type: 'website',
   },
 }
