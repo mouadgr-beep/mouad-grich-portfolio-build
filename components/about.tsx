@@ -23,7 +23,7 @@ export function About() {
             <Reveal>
               <p>
                 I&apos;m <span className="text-foreground font-semibold">Mouad Grich</span>, a
-                graphic designer and visual artist based in Marrakech, Morocco. I turn ideas
+                graphic designer and visual artist based in Tanger, Morocco. I turn ideas
                 into posters people actually stop for — match-day graphics that feel like
                 movie posters, product ads with editorial polish, and cultural visuals with
                 a sense of humor.
@@ -41,7 +41,7 @@ export function About() {
             </Reveal>
             <Reveal delay={0.2}>
               <p>
-                Currently studying design at CMC Marrakech while taking on freelance projects
+                Currently studying design at CMC Tanger while taking on freelance projects
                 for clients who want work with personality — not templates.
               </p>
             </Reveal>
