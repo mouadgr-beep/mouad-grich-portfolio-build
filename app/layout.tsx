@@ -18,7 +18,7 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: 'Mouad Grich — Graphic Designer & Visual Artist',
   description:
-    'Portfolio of Mouad Grich, a graphic designer and visual artist from Marrakech, Morocco. Sports posters, brand campaigns, and cultural visuals that stop the scroll.',
+    'Portfolio of Mouad Grich, a graphic designer and visual artist from Tanger, Morocco. Sports posters, brand campaigns, and cultural visuals that stop the scroll.',
   generator: 'v0.app',
   openGraph: {
     title: 'Mouad Grich — Graphic Designer & Visual Artist',
