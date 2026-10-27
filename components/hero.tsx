@@ -57,7 +57,7 @@ export function Hero() {
           <p data-hero="line" className="mb-6 flex items-center gap-3 text-sm md:text-base">
             <span className="inline-block h-2 w-2 rounded-full bg-brand" />
             <span className="font-medium uppercase tracking-[0.3em] text-muted-foreground">
-              Marrakech, Morocco
+              Tanger, Morocco
             </span>
           </p>
         </div>
@@ -78,7 +78,7 @@ export function Hero() {
         <div className="mt-10 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <p data-hero="meta" className="max-w-md text-base md:text-lg leading-relaxed text-muted-foreground">
             Graphic designer crafting scroll-stopping posters and campaigns for sports,
-            brands, and culture — from the heart of Marrakech to feeds everywhere.
+            brands, and culture — from the heart of Tanger to feeds everywhere.
           </p>
           <div data-hero="meta" className="flex items-center gap-6">
             <a
