@@ -5,9 +5,9 @@ import { createClient } from '@/lib/supabase/client'
 import { Reveal } from '@/components/reveal'
 
 const socials = [
-  { label: 'Instagram', href: 'https://instagram.com', handle: '@mouadgrich' },
-  { label: 'Behance', href: 'https://behance.net', handle: '/mouadgrich' },
-  { label: 'TikTok', href: 'https://tiktok.com', handle: '@mouadgrich' },
+  { label: 'Instagram', href: 'https://www.instagram.com/mou34d_grh?exln=czdlNmQydjIyODV3', handle: '@mouadgrich' },
+  { label: 'Behance', href: 'https://www.behance.net/mouadgrich1', handle: '/mouadgrich' },
+  { label: 'Linkdin', href: 'https://www.linkedin.com/in/mouad-grich-9076733a4?utm_source=share_via&utm_content=profile&utm_medium=member_android', handle: '@mouadgrich' },
 ]
 
 export function Contact() {
